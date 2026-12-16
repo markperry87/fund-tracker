@@ -4,14 +4,6 @@
       "name": "S&P 500",
       "history": [
         {
-          "date": "2025-12-02",
-          "close": 6829.370117
-        },
-        {
-          "date": "2025-12-03",
-          "close": 6849.720215
-        },
-        {
           "date": "2025-12-04",
           "close": 6857.120117
         },
@@ -1042,20 +1034,20 @@
         {
           "date": "2026-12-14",
           "close": 6984.580078
+        },
+        {
+          "date": "2026-12-15",
+          "close": 6893.459961
+        },
+        {
+          "date": "2026-12-16",
+          "close": 6974.080078
         }
       ]
     },
     "^GSPTSE": {
       "name": "TSX Composite",
       "history": [
-        {
-          "date": "2025-12-02",
-          "close": 31049.300781
-        },
-        {
-          "date": "2025-12-03",
-          "close": 31160.5
-        },
         {
           "date": "2025-12-04",
           "close": 31477.599609
@@ -2087,20 +2079,20 @@
         {
           "date": "2026-12-14",
           "close": 34394.0
+        },
+        {
+          "date": "2026-12-15",
+          "close": 34220.898438
+        },
+        {
+          "date": "2026-12-16",
+          "close": 34241.101562
         }
       ]
     },
     "EFA": {
       "name": "MSCI EAFE ETF (EFA)",
       "history": [
-        {
-          "date": "2025-12-02",
-          "close": 95.040001
-        },
-        {
-          "date": "2025-12-03",
-          "close": 95.550003
-        },
         {
           "date": "2025-12-04",
           "close": 95.809998
@@ -3132,20 +3124,20 @@
         {
           "date": "2026-12-14",
           "close": 97.529999
+        },
+        {
+          "date": "2026-12-15",
+          "close": 95.82
+        },
+        {
+          "date": "2026-12-16",
+          "close": 95.669998
         }
       ]
     },
     "XUS.TO": {
       "name": "iShares Core S&P 500 Index ETF (XUS)",
       "history": [
-        {
-          "date": "2025-12-02",
-          "close": 59.349998
-        },
-        {
-          "date": "2025-12-03",
-          "close": 59.419998
-        },
         {
           "date": "2025-12-04",
           "close": 59.52
@@ -4177,20 +4169,20 @@
         {
           "date": "2026-12-14",
           "close": 62.48
+        },
+        {
+          "date": "2026-12-15",
+          "close": 61.650002
+        },
+        {
+          "date": "2026-12-16",
+          "close": 62.52
         }
       ]
     },
     "XIC.TO": {
       "name": "iShares Core S&P/TSX Capped Composite Index ETF (XIC)",
       "history": [
-        {
-          "date": "2025-12-02",
-          "close": 49.650002
-        },
-        {
-          "date": "2025-12-03",
-          "close": 49.860001
-        },
         {
           "date": "2025-12-04",
           "close": 50.369999
@@ -5222,20 +5214,20 @@
         {
           "date": "2026-12-14",
           "close": 55.07
+        },
+        {
+          "date": "2026-12-15",
+          "close": 54.830002
+        },
+        {
+          "date": "2026-12-16",
+          "close": 54.84
         }
       ]
     },
     "XFH.TO": {
       "name": "iShares Core MSCI EAFE IMI Index ETF (CAD-Hedged) (XFH)",
       "history": [
-        {
-          "date": "2025-12-02",
-          "close": 37.485001
-        },
-        {
-          "date": "2025-12-03",
-          "close": 37.490002
-        },
         {
           "date": "2025-12-04",
           "close": 37.619999
@@ -6267,19 +6259,27 @@
         {
           "date": "2026-12-14",
           "close": 40.950001
+        },
+        {
+          "date": "2026-12-15",
+          "close": 40.555
+        },
+        {
+          "date": "2026-12-16",
+          "close": 40.77
         }
       ]
     }
   },
-  "last_updated": "2026-12-15T11:17:41.256349Z",
+  "last_updated": "2026-12-16T22:07:54.923406Z",
   "status": {
     "^GSPC": {
-      "date": "2026-12-14",
-      "as_of": "2026-12-14",
-      "price": 6984.580078,
-      "reference_price": 7066.169922,
-      "change": -81.59,
-      "change_percent": -1.15,
+      "date": "2026-12-16",
+      "as_of": "2026-12-16",
+      "price": 6974.080078,
+      "reference_price": 6893.459961,
+      "change": 80.62,
+      "change_percent": 1.17,
       "is_open": false,
       "mode": "1D",
       "label": "1D",
@@ -6287,12 +6287,12 @@
       "source": "saved"
     },
     "^GSPTSE": {
-      "date": "2026-12-14",
-      "as_of": "2026-12-14",
-      "price": 34394.0,
-      "reference_price": 34712.0,
-      "change": -318.0,
-      "change_percent": -0.92,
+      "date": "2026-12-16",
+      "as_of": "2026-12-16",
+      "price": 34241.101562,
+      "reference_price": 34220.898438,
+      "change": 20.2,
+      "change_percent": 0.06,
       "is_open": false,
       "mode": "1D",
       "label": "1D",
@@ -6300,12 +6300,12 @@
       "source": "saved"
     },
     "EFA": {
-      "date": "2026-12-14",
-      "as_of": "2026-12-14",
-      "price": 97.529999,
-      "reference_price": 98.440002,
-      "change": -0.91,
-      "change_percent": -0.92,
+      "date": "2026-12-16",
+      "as_of": "2026-12-16",
+      "price": 95.669998,
+      "reference_price": 95.82,
+      "change": -0.15,
+      "change_percent": -0.16,
       "is_open": false,
       "mode": "1D",
       "label": "1D",
@@ -6313,12 +6313,12 @@
       "source": "saved"
     },
     "XUS.TO": {
-      "date": "2026-12-14",
-      "as_of": "2026-12-14",
-      "price": 62.48,
-      "reference_price": 62.990002,
-      "change": -0.51,
-      "change_percent": -0.81,
+      "date": "2026-12-16",
+      "as_of": "2026-12-16",
+      "price": 62.52,
+      "reference_price": 61.650002,
+      "change": 0.87,
+      "change_percent": 1.41,
       "is_open": false,
       "mode": "1D",
       "label": "1D",
@@ -6326,12 +6326,12 @@
       "source": "saved"
     },
     "XIC.TO": {
-      "date": "2026-12-14",
-      "as_of": "2026-12-14",
-      "price": 55.07,
-      "reference_price": 55.599998,
-      "change": -0.53,
-      "change_percent": -0.95,
+      "date": "2026-12-16",
+      "as_of": "2026-12-16",
+      "price": 54.84,
+      "reference_price": 54.830002,
+      "change": 0.01,
+      "change_percent": 0.02,
       "is_open": false,
       "mode": "1D",
       "label": "1D",
@@ -6339,12 +6339,12 @@
       "source": "saved"
     },
     "XFH.TO": {
-      "date": "2026-12-14",
-      "as_of": "2026-12-14",
-      "price": 40.950001,
-      "reference_price": 41.23,
-      "change": -0.28,
-      "change_percent": -0.68,
+      "date": "2026-12-16",
+      "as_of": "2026-12-16",
+      "price": 40.77,
+      "reference_price": 40.555,
+      "change": 0.22,
+      "change_percent": 0.53,
       "is_open": false,
       "mode": "1D",
       "label": "1D",
@@ -6352,6 +6352,6 @@
       "source": "saved"
     }
   },
-  "status_last_updated": "2026-12-15T11:17:41.256349Z",
+  "status_last_updated": "2026-12-16T22:07:54.923406Z",
   "price_basis": "split_adjusted_price"
 }
