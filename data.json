@@ -1202,6 +1202,11 @@
           "date": "2026-12-18",
           "nav": 19.8651,
           "change_percent": null
+        },
+        {
+          "date": "2026-12-21",
+          "nav": 20.0305,
+          "change_percent": null
         }
       ]
     },
@@ -2407,6 +2412,11 @@
           "date": "2026-12-18",
           "nav": 17.9891,
           "change_percent": 1.0
+        },
+        {
+          "date": "2026-12-21",
+          "nav": 18.0654,
+          "change_percent": 0.4
         }
       ]
     },
@@ -3607,6 +3617,11 @@
           "date": "2026-12-18",
           "nav": 16.4526,
           "change_percent": 0.7
+        },
+        {
+          "date": "2026-12-21",
+          "nav": 16.5404,
+          "change_percent": 0.5
         }
       ]
     },
@@ -6017,6 +6032,11 @@
           "date": "2026-12-18",
           "nav": 19.101,
           "change_percent": 1.4
+        },
+        {
+          "date": "2026-12-21",
+          "nav": 19.1473,
+          "change_percent": 0.2
         }
       ]
     },
@@ -8357,11 +8377,16 @@
           "date": "2026-12-18",
           "nav": 11.6359,
           "change_percent": 0.0
+        },
+        {
+          "date": "2026-12-21",
+          "nav": 11.5143,
+          "change_percent": null
         }
       ]
     }
   },
-  "last_updated": "2026-12-22T02:12:33.261418Z",
-  "last_checked": "2026-12-22T02:12:33.261418Z",
-  "rbc_data_date": "2026-12-18"
+  "last_updated": "2026-12-22T02:43:48.178277Z",
+  "last_checked": "2026-12-22T02:43:48.178277Z",
+  "rbc_data_date": "2026-12-21"
 }
