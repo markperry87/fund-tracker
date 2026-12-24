@@ -4,10 +4,6 @@
       "name": "S&P 500",
       "history": [
         {
-          "date": "2025-12-09",
-          "close": 6840.509766
-        },
-        {
           "date": "2025-12-10",
           "close": 6886.680176
         },
@@ -1042,6 +1038,10 @@
         {
           "date": "2026-12-21",
           "close": 7349.160156
+        },
+        {
+          "date": "2026-12-23",
+          "close": 7378.439941
         }
       ]
     },
@@ -2085,8 +2085,8 @@
           "close": 34956.601562
         },
         {
-          "date": "2026-12-22",
-          "close": 34952.238281
+          "date": "2026-12-23",
+          "close": 35274.839844
         }
       ]
     },
@@ -3130,8 +3130,8 @@
           "close": 98.629997
         },
         {
-          "date": "2026-12-22",
-          "close": 99.099998
+          "date": "2026-12-23",
+          "close": 99.75
         }
       ]
     },
@@ -4175,8 +4175,8 @@
           "close": 65.470001
         },
         {
-          "date": "2026-12-22",
-          "close": 65.07
+          "date": "2026-12-23",
+          "close": 65.660004
         }
       ]
     },
@@ -5220,8 +5220,8 @@
           "close": 56.029999
         },
         {
-          "date": "2026-12-22",
-          "close": 56.0
+          "date": "2026-12-23",
+          "close": 56.560001
         }
       ]
     },
@@ -6265,21 +6265,21 @@
           "close": 41.849998
         },
         {
-          "date": "2026-12-22",
-          "close": 41.970001
+          "date": "2026-12-23",
+          "close": 42.310001
         }
       ]
     }
   },
-  "last_updated": "2026-12-23T00:40:08.083933Z",
+  "last_updated": "2026-12-24T00:07:00.135919Z",
   "status": {
     "^GSPC": {
-      "date": "2026-12-21",
-      "as_of": "2026-12-21",
-      "price": 7349.160156,
-      "reference_price": 7301.330078,
-      "change": 47.83,
-      "change_percent": 0.66,
+      "date": "2026-12-23",
+      "as_of": "2026-12-23",
+      "price": 7378.439941,
+      "reference_price": 7349.160156,
+      "change": 29.28,
+      "change_percent": 0.4,
       "is_open": false,
       "mode": "1D",
       "label": "1D",
@@ -6287,12 +6287,12 @@
       "source": "saved"
     },
     "^GSPTSE": {
-      "date": "2026-12-22",
-      "as_of": "2026-12-22",
-      "price": 34952.238281,
+      "date": "2026-12-23",
+      "as_of": "2026-12-23",
+      "price": 35274.839844,
       "reference_price": 34956.601562,
-      "change": -4.36,
-      "change_percent": -0.01,
+      "change": 318.24,
+      "change_percent": 0.91,
       "is_open": false,
       "mode": "1D",
       "label": "1D",
@@ -6300,12 +6300,12 @@
       "source": "saved"
     },
     "EFA": {
-      "date": "2026-12-22",
-      "as_of": "2026-12-22",
-      "price": 99.099998,
+      "date": "2026-12-23",
+      "as_of": "2026-12-23",
+      "price": 99.75,
       "reference_price": 98.629997,
-      "change": 0.47,
-      "change_percent": 0.48,
+      "change": 1.12,
+      "change_percent": 1.14,
       "is_open": false,
       "mode": "1D",
       "label": "1D",
@@ -6313,12 +6313,12 @@
       "source": "saved"
     },
     "XUS.TO": {
-      "date": "2026-12-22",
-      "as_of": "2026-12-22",
-      "price": 65.07,
+      "date": "2026-12-23",
+      "as_of": "2026-12-23",
+      "price": 65.660004,
       "reference_price": 65.470001,
-      "change": -0.4,
-      "change_percent": -0.61,
+      "change": 0.19,
+      "change_percent": 0.29,
       "is_open": false,
       "mode": "1D",
       "label": "1D",
@@ -6326,12 +6326,12 @@
       "source": "saved"
     },
     "XIC.TO": {
-      "date": "2026-12-22",
-      "as_of": "2026-12-22",
-      "price": 56.0,
+      "date": "2026-12-23",
+      "as_of": "2026-12-23",
+      "price": 56.560001,
       "reference_price": 56.029999,
-      "change": -0.03,
-      "change_percent": -0.05,
+      "change": 0.53,
+      "change_percent": 0.95,
       "is_open": false,
       "mode": "1D",
       "label": "1D",
@@ -6339,12 +6339,12 @@
       "source": "saved"
     },
     "XFH.TO": {
-      "date": "2026-12-22",
-      "as_of": "2026-12-22",
-      "price": 41.970001,
+      "date": "2026-12-23",
+      "as_of": "2026-12-23",
+      "price": 42.310001,
       "reference_price": 41.849998,
-      "change": 0.12,
-      "change_percent": 0.29,
+      "change": 0.46,
+      "change_percent": 1.1,
       "is_open": false,
       "mode": "1D",
       "label": "1D",
@@ -6352,6 +6352,6 @@
       "source": "saved"
     }
   },
-  "status_last_updated": "2026-12-23T00:40:08.083933Z",
+  "status_last_updated": "2026-12-24T00:07:00.135919Z",
   "price_basis": "split_adjusted_price"
 }
