@@ -2086,7 +2086,7 @@
         },
         {
           "date": "2026-12-24",
-          "close": 35460.25
+          "close": 35460.300781
         }
       ]
     },
@@ -6271,7 +6271,7 @@
       ]
     }
   },
-  "last_updated": "2026-12-25T00:01:03.135847Z",
+  "last_updated": "2026-12-25T19:40:57.344729Z",
   "status": {
     "^GSPC": {
       "date": "2026-12-24",
@@ -6289,9 +6289,9 @@
     "^GSPTSE": {
       "date": "2026-12-24",
       "as_of": "2026-12-24",
-      "price": 35460.25,
+      "price": 35460.300781,
       "reference_price": 35274.800781,
-      "change": 185.45,
+      "change": 185.5,
       "change_percent": 0.53,
       "is_open": false,
       "mode": "1D",
@@ -6352,6 +6352,6 @@
       "source": "saved"
     }
   },
-  "status_last_updated": "2026-12-25T00:01:03.135847Z",
+  "status_last_updated": "2026-12-25T19:40:57.344729Z",
   "price_basis": "split_adjusted_price"
 }
