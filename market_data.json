@@ -2086,17 +2086,13 @@
         },
         {
           "date": "2026-12-29",
-          "close": 35533.160156
+          "close": 35533.199219
         }
       ]
     },
     "EFA": {
       "name": "MSCI EAFE ETF (EFA)",
       "history": [
-        {
-          "date": "2025-12-15",
-          "close": 97.089996
-        },
         {
           "date": "2025-12-16",
           "close": 94.919998
@@ -3132,6 +3128,10 @@
         {
           "date": "2026-12-28",
           "close": 100.209999
+        },
+        {
+          "date": "2026-12-29",
+          "close": 99.900002
         }
       ]
     },
@@ -6271,87 +6271,87 @@
       ]
     }
   },
-  "last_updated": "2026-12-30T02:06:23.010096Z",
+  "last_updated": "2026-12-30T20:38:13.764131Z",
   "status": {
     "^GSPC": {
-      "date": "2026-12-29",
-      "as_of": "2026-12-29",
-      "price": 7393.399902,
-      "reference_price": 7418.970215,
-      "change": -25.57,
-      "change_percent": -0.34,
-      "is_open": false,
-      "mode": "1D",
-      "label": "1D",
+      "date": "2026-12-30",
+      "as_of": "2026-12-30T20:35:00Z",
+      "price": 7328.549805,
+      "reference_price": 7393.399902,
+      "change": -64.85,
+      "change_percent": -0.88,
+      "is_open": true,
+      "mode": "intraday",
+      "label": "Today",
       "comparison_basis": "previous_close",
       "source": "saved"
     },
     "^GSPTSE": {
-      "date": "2026-12-29",
-      "as_of": "2026-12-29",
-      "price": 35533.160156,
-      "reference_price": 35460.300781,
-      "change": 72.86,
-      "change_percent": 0.21,
-      "is_open": false,
-      "mode": "1D",
-      "label": "1D",
+      "date": "2026-12-30",
+      "as_of": "2026-12-30T20:35:00Z",
+      "price": 35382.0,
+      "reference_price": 35533.199219,
+      "change": -151.2,
+      "change_percent": -0.43,
+      "is_open": true,
+      "mode": "intraday",
+      "label": "Today",
       "comparison_basis": "previous_close",
       "source": "saved"
     },
     "EFA": {
-      "date": "2026-12-28",
-      "as_of": "2026-12-28",
-      "price": 100.209999,
-      "reference_price": 100.620003,
-      "change": -0.41,
-      "change_percent": -0.41,
-      "is_open": false,
-      "mode": "1D",
-      "label": "1D",
+      "date": "2026-12-30",
+      "as_of": "2026-12-30T20:35:00Z",
+      "price": 99.599998,
+      "reference_price": 99.900002,
+      "change": -0.3,
+      "change_percent": -0.3,
+      "is_open": true,
+      "mode": "intraday",
+      "label": "Today",
       "comparison_basis": "previous_close",
       "source": "saved"
     },
     "XUS.TO": {
-      "date": "2026-12-29",
-      "as_of": "2026-12-29",
-      "price": 66.129997,
-      "reference_price": 66.029999,
-      "change": 0.1,
-      "change_percent": 0.15,
-      "is_open": false,
-      "mode": "1D",
-      "label": "1D",
+      "date": "2026-12-30",
+      "as_of": "2026-12-30T20:35:00Z",
+      "price": 65.18,
+      "reference_price": 66.129997,
+      "change": -0.95,
+      "change_percent": -1.44,
+      "is_open": true,
+      "mode": "intraday",
+      "label": "Today",
       "comparison_basis": "previous_close",
       "source": "saved"
     },
     "XIC.TO": {
-      "date": "2026-12-29",
-      "as_of": "2026-12-29",
-      "price": 56.959999,
-      "reference_price": 56.889999,
-      "change": 0.07,
-      "change_percent": 0.12,
-      "is_open": false,
-      "mode": "1D",
-      "label": "1D",
+      "date": "2026-12-30",
+      "as_of": "2026-12-30T20:35:00Z",
+      "price": 56.439999,
+      "reference_price": 56.959999,
+      "change": -0.52,
+      "change_percent": -0.91,
+      "is_open": true,
+      "mode": "intraday",
+      "label": "Today",
       "comparison_basis": "previous_close",
       "source": "saved"
     },
     "XFH.TO": {
-      "date": "2026-12-29",
-      "as_of": "2026-12-29",
-      "price": 42.740002,
-      "reference_price": 42.560001,
-      "change": 0.18,
-      "change_percent": 0.42,
-      "is_open": false,
-      "mode": "1D",
-      "label": "1D",
+      "date": "2026-12-30",
+      "as_of": "2026-12-30T20:20:00Z",
+      "price": 42.099998,
+      "reference_price": 42.740002,
+      "change": -0.64,
+      "change_percent": -1.5,
+      "is_open": true,
+      "mode": "intraday",
+      "label": "Today",
       "comparison_basis": "previous_close",
       "source": "saved"
     }
   },
-  "status_last_updated": "2026-12-30T02:06:23.010096Z",
+  "status_last_updated": "2026-12-30T20:38:13.764131Z",
   "price_basis": "split_adjusted_price"
 }
