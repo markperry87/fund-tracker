@@ -2086,17 +2086,13 @@
         },
         {
           "date": "2026-12-31",
-          "close": 35173.121094
+          "close": 35173.101562
         }
       ]
     },
     "EFA": {
       "name": "MSCI EAFE ETF (EFA)",
       "history": [
-        {
-          "date": "2025-12-17",
-          "close": 94.150002
-        },
         {
           "date": "2025-12-18",
           "close": 94.82
@@ -3132,6 +3128,10 @@
         {
           "date": "2026-12-30",
           "close": 99.510002
+        },
+        {
+          "date": "2026-12-31",
+          "close": 99.089996
         }
       ]
     },
@@ -6271,7 +6271,7 @@
       ]
     }
   },
-  "last_updated": "2027-01-01T01:50:27.556584Z",
+  "last_updated": "2027-01-02T02:09:08.432958Z",
   "status": {
     "^GSPC": {
       "date": "2026-12-31",
@@ -6289,9 +6289,9 @@
     "^GSPTSE": {
       "date": "2026-12-31",
       "as_of": "2026-12-31",
-      "price": 35173.121094,
+      "price": 35173.101562,
       "reference_price": 35318.898438,
-      "change": -145.78,
+      "change": -145.8,
       "change_percent": -0.41,
       "is_open": false,
       "mode": "1D",
@@ -6300,12 +6300,12 @@
       "source": "saved"
     },
     "EFA": {
-      "date": "2026-12-30",
-      "as_of": "2026-12-30",
-      "price": 99.510002,
-      "reference_price": 99.900002,
-      "change": -0.39,
-      "change_percent": -0.39,
+      "date": "2026-12-31",
+      "as_of": "2026-12-31",
+      "price": 99.089996,
+      "reference_price": 99.510002,
+      "change": -0.42,
+      "change_percent": -0.42,
       "is_open": false,
       "mode": "1D",
       "label": "1D",
@@ -6352,6 +6352,6 @@
       "source": "saved"
     }
   },
-  "status_last_updated": "2027-01-01T01:50:27.556584Z",
+  "status_last_updated": "2027-01-02T02:09:08.432958Z",
   "price_basis": "split_adjusted_price"
 }
